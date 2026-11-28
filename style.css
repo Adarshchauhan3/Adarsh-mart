@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: #172d25;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header h1 span {
+    color: #c6e7a0;
+}
+
+header input {
+    padding: 12px;
+    width: 40%;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 11px 17px;
+    background: #244d3d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #477b5f;
+}
+
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav button {
+    margin: 5px;
+}
+
+.banner {
+    background: #dce9d1;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    margin-bottom: 20px;
+}
+
+main {
+    padding: 30px 5%;
+}
+
+main h2 {
+    margin-bottom: 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0001;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.product p {
+    margin-bottom: 10px;
+}
+
+.product button {
+    margin: 4px 2px;
+}
+
+.admin, .cart {
+    background: white;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 8px;
+}
+
+.admin input, .admin select,
+.admin textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.cart-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+footer {
+    text-align: center;
+    background: #172d25;
+    color: white;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    header input {
+        width: 100%;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+}
